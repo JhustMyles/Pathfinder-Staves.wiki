@@ -1,4 +1,4 @@
-**## Basic Staves:**
+## **Basic Staves:**
 Staff of Fire
 Staff of Water
 Staff of Air
@@ -6,7 +6,7 @@ Staff of Earth
 Staff of Healing
 Animal Staff
 
-**## Advanced Staves:**
+## **Advanced Staves:**
 Staff of Elemental Power
 Boreal Staff
 Staff of the Tempest
@@ -19,7 +19,7 @@ Guardian Staff
 Staff of Protection
 Staff of Final Rest
 
-**## Legendary Staves:**
+## **Legendary Staves:**
 Fiendbreaker
 Staff of Arcane Might
 Dragonprism Staff
