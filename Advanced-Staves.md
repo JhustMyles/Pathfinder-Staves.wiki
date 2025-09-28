@@ -1,5 +1,5 @@
 ## **Advanced Staves**:
-Advanced Staves are those whose progression normally comes at Levels 6, 8, and 12. They will normally have up to Rank 6 spells, and their passives are often more notable.
+Advanced Staves are those whose progression comes at Levels 6, 8, and/or 12. They will normally have up to Rank 6 spells, and their passives are often more notable.
 
 ### **Boreal Staff**
 * Passive: Runes, 2d4 Special Attack (1/fight)
@@ -70,14 +70,14 @@ Advanced Staves are those whose progression normally comes at Levels 6, 8, and 1
 * Notes: Level 6 and 12 are the levels this staff has progression for
 
 ### **Ringmaster Staff**
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
-* Notes:
+* Passive: _Project Voice (No Idea)_
+* Cantrip: Dancing Lights
+* Rank 1: Featherfall, _Floating Disc (No Idea)_
+* Rank 2: Glitterdust, Mist, _Illusory Creature (No Idea)_
+* Rank 3: _Pyrotechnics (In Dev.)_, _Entrall (No Idea)_
+* Rank 4: Freedom of Movement, _Summon Animal (In Main Dev.)_
+* Rank 5: Command, _Cloak of Colors (In Dev.)_
+* Notes: Level 6 and 12 are the levels this staff has progression for
 
 ### **Guardian Staff**
 * Passive: 
