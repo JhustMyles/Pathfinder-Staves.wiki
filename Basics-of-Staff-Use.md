@@ -1,4 +1,4 @@
-**# Staff Charges:**
+## **# Staff Charges:**
 Staves come with a set amount of staff charges that can be used in a given day, equal to the rank of your highest spell slot. 
 * Ex. Hitting level 11 and getting your first 6th rank spell slots would increase the number of staff charges you get at base to 6.
 
