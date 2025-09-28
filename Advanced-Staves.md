@@ -49,13 +49,14 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They w
 * Note 2: May eventually change Faithwarden to a Verdant Staff and add a ring with its current effect
 
 ### **Staff of Control**
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
+* Passive: +1 Diplomacy
+* Cantrip: Daze
+* Rank 1: Charm, Command
+* Rank 2: Stupefy, Blazing Invective, _Laughing Fit (In Dev.)_
+* Rank 3: Hypnotize, _Enthrall (No Idea)_
+* Rank 4: Confusion, Charm, _Suggestion (No Idea)_
+* Rank 5: Command, _Subconcious Suggestion (No Idea)_
+* Rank 6: Dominate, Never Mind
 * Notes:
 
 ### **Staff of Impossible Visions**
