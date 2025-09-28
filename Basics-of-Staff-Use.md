@@ -9,15 +9,14 @@ Spells cost a number of staff charges equal to their rank.
 ## **Flexible Casting**
 Spontaneous Casters can consume a spell slot of a given rank to give themselves a buff that reduces the cost of an equal ranked staff spell to one charge. 
 
-This currently works as stated in the mod, but keep in mind that you must cast the Staff Spell on the same turn you use Flexible Casting, otherwise your spell slot is lost for no gain.
 > * Ex. Consuming a Rank 3 spell slot to cast a Rank 3 Fireball for 1 staff charge. 
 * (Unlocked @ Level 3)
 * There is no Rank 1 version of this ability, as it would be a waste of your own resources
 * Usable as many times a day as you have the resources for
+* Keep in mind that you must cast the Staff Spell on the same turn you use Flexible Casting, otherwise your spell slot is lost for no gain.
 
 ## **Staff Preperation** (Unlocked @ Level 1)
 Prepared Casters can consume a spell slot of a given rank to give themselves staff charges equal to the consumed slot. 
 
-Works as stated, with additional ranks unlocked as you level up.
 > * Ex. Consuming a Rank 3 spell slot to gain 3 additional Staff Charges.
 * Usable once per day
