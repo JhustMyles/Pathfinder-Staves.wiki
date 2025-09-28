@@ -60,13 +60,13 @@ Advanced Staves are those whose progression normally comes at Levels 6, 8, and 1
 * Notes:
 
 ### **Staff of Impossible Visions**
-* Passive: Short range Eye summon (In Dev.)
+* Passive: _Short range Eye summon (In Dev.)_
 * Cantrip: Daze
 * Rank 1: Fear, Phantom Pain
-* Rank 2: Augury (No Idea), Paranoia (No Idea)
+* Rank 2: _Augury (No Idea)_, _Paranoia (No Idea)_
 * Rank 3: Hypnotize, Paralyze
-* Rank 4: Vision of Death, Countless Eyes (In Dev.)
-* Rank 5: Strange Geometry (No Idea)
+* Rank 4: Vision of Death, _Countless Eyes (In Dev.)_
+* Rank 5: _Strange Geometry (No Idea)_
 * Notes: Level 6 and 12 are the levels this staff has progression for
 
 ### **Ringmaster Staff**
