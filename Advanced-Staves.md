@@ -38,14 +38,15 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They w
 * Notes: Will get a unique appearance eventually, thinking a floating transmuter stone over an empty Boreal Staff?
 
 ### **Verdant Staff**
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
-* Notes:
+* Passive: +2 Nature
+* Cantrip: Tanglevine
+* Rank 1: Runic Weapon, Magic Armor
+* Rank 2: Engtangling Flora, Oaken Resilience, _One With Plants (No Idea)_, _Shape Wood (No Idea)_
+* Rank 3: Murderous Vine, _Speak With Plants (No Idea)_, _Wall of Thorns (In Dev.)_
+* Rank 4: Oaken Resilience, Murderous Vine, _Speak With Plants (No Idea)_
+* Rank 5: _Wall of Thorns (In Dev.)_, _Plant Form (No Idea)_
+* Note 1: Level 6 and 12 are the levels this staff has progression for
+* Note 2: May eventually change Faithwarden to a Verdant Staff and add a ring with its current effect
 
 ### **Ringmaster Staff**
 * Passive: 
