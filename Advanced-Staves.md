@@ -80,31 +80,10 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and/or 12. The
 * Notes: Level 6 and 12 are the levels this staff has progression for
 
 ### **Guardian Staff**
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
-* Notes:
+* _Notes: In Dev, lots of custom spells for this one!_
 
 ### **Staff of Protection**
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
-* Notes:
+* _Notes: In Dev, lots of custom spells for this one!_
 
 ### **Staff of Final Rest**
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
-* Notes:
+* _Notes: In Dev, lots of custom spells for this one!_
