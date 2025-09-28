@@ -27,14 +27,15 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They w
 * _Notes: In Dev, lots of custom spells for this one!_
 
 ### **Staff of Elemental Power**
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
-* Notes:
+* Passive: +2 Nature
+* Cantrip: Frostbite
+* Rank 1: Breathe Fire, Pummeling Rubble, Thunderstrike
+* Rank 2: Blazing Bolt, Resist Energy
+* Rank 3: Fireball, Lightning Bolt
+* Rank 4: Resist Energy, Wall of Fire
+* Rank 5: Howling Blizzard, Wall of Ice
+* Rank 6: Fireball, Chain Lightning
+* Notes: Will get a unique appearance eventually, thinking a floating transmuter stone over an empty Boreal Staff?
 
 ### **Verdant Staff**
 * Passive: 
