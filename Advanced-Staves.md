@@ -24,14 +24,7 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They w
 * Rank 6: Chain Lightning, Hydraulic Torrent
 
 ### **Staff of Metal**
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
-* Notes:
+*** Notes: In Dev, lots of custom spells for this one!**
 
 ### **Staff of Elemental Power**
 * Passive: 
