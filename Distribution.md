@@ -15,7 +15,6 @@
 ### **Mountain Pass:**
 * Lady Esther - Monastary Trail - Primal
 * Jeera - Creche - Occult
-*
 
 ## **Act Two:**
 ### **Last Light:**
