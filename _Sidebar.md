@@ -10,6 +10,7 @@ Staves
 * [Legendary Staves][ls]
 
 [home]:https://github.com/JhustMyles/Pathfinder-Staves/wiki
+[basic]:https://github.com/JhustMyles/Pathfinder-Staves/wiki/Basics-of-Staff-Use
 [dist]:https://github.com/JhustMyles/Pathfinder-Staves/wiki/Distribution
 [bs]:https://github.com/JhustMyles/Pathfinder-Staves/wiki/Basic-Staves
 [c]:https://github.com/JhustMyles/Pathfinder-Staves/wiki/Coda
