@@ -1,5 +1,6 @@
 ## **Basic Staves**:
-### **Staff of Fire**
+### **Staff of Fire** 
+* Level: 3, 8, 12
 * Passive: Set Objects on Fire
 * Cantrip: Ignition
 * Rank 1: Breathe Fire
@@ -9,6 +10,7 @@
 * Rank 5: Fireball, Wall of Fire
 
 ### **Staff of Water**
+* Level: 3, 8, 12
 * Passive: Fire Resistance (2,5,10)
 * Cantrip: Frostbite, _Spout (In Dev.)_
 * Rank 1: Create Water, Hydraulic Push
@@ -18,6 +20,7 @@
 * Rank 5: Geyser, _Control Water (No Idea)_
 
 ### Staff of Air
+* Level: 3, 8, 12
 * Passive: Step into Difficult Terrain
 * Cantrip: Electric Arc, _Gale Blast (In Dev.)_
 * Rank 1: Gust of Wind, Tailwind, _Air Bubble (In Dev.)_
@@ -27,6 +30,7 @@
 * Rank 5: Blazing Dive, Lightning Bolt, _Lightning Storm (In Main Dev.)_
 
 ### Staff of Earth
+* Level: 3, 8, 12
 * Passive: +1 Reflex Save
 * Cantrip: Scatter Scree
 * Rank 1: Pummeling Rubble
@@ -36,6 +40,7 @@
 * Rank 5: Blazing Fissure, _Wall of Stone (In Dev.)_
 
 ### Staff of Healing
+* Level: 4, 8, 12
 * Passive: Additional Healing
 * Cantrip: Stabilize
 * Rank 1: Heal
