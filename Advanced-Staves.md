@@ -57,7 +57,6 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and/or 12. The
 * Rank 4: Confusion, Charm, _Suggestion (No Idea)_
 * Rank 5: Command, _Subconcious Suggestion (No Idea)_
 * Rank 6: Dominate, Never Mind
-* Notes:
 
 ### **Staff of Impossible Visions**
 * Passive: _Short range Eye summon (In Dev.)_
@@ -67,7 +66,8 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and/or 12. The
 * Rank 3: Hypnotize, Paralyze
 * Rank 4: Vision of Death, _Countless Eyes (In Dev.)_
 * Rank 5: _Strange Geometry (No Idea)_
-* Notes: Level 6 and 12 are the levels this staff has progression for
+* Note 1: Level 6 and 12 are the levels this staff has progression for
+* Note 2: NOT CURRENTLY IMPLEMENTED
 
 ### **Ringmaster Staff**
 * Passive: _Project Voice (No Idea)_
@@ -77,7 +77,8 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and/or 12. The
 * Rank 3: _Pyrotechnics (In Dev.)_, _Entrall (No Idea)_
 * Rank 4: Freedom of Movement, _Summon Animal (In Main Dev.)_
 * Rank 5: Command, _Cloak of Colors (In Dev.)_
-* Notes: Level 6 and 12 are the levels this staff has progression for
+* Note 1: Level 6 and 12 are the levels this staff has progression for
+* Note 2: NOT CURRENTLY IMPLEMENTED
 
 ### **Guardian Staff**
 * _Notes: In Dev, lots of custom spells for this one!_
