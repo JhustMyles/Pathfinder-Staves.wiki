@@ -1,5 +1,5 @@
 ## **Advanced Staves**:
-Advanced Staves are those whose progression comes at Levels 6, 8, and/or 12. They will normally have up to Rank 6 spells, and their passives are often more notable.
+Advanced Staves are those whose progression comes at Levels 6, 10, and/or 14. They will normally have up to Rank 6 spells, and their passives are often more notable.
 
 ### **Boreal Staff**
 * Passive: Runes, 2d4 Special Attack (1/fight)
