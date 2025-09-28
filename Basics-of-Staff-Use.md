@@ -15,7 +15,7 @@ Spontaneous Casters can consume a spell slot of a given rank to give themselves 
 * Usable as many times a day as you have the resources for
 * Keep in mind that you must cast the Staff Spell on the same turn you use Flexible Casting, otherwise your spell slot is lost for no gain.
 
-## **Staff Preperation** (Unlocked @ Level 1)
+## **Staff Preperation**
 Prepared Casters can consume a spell slot of a given rank to give themselves staff charges equal to the consumed slot. 
 
 > * Ex. Consuming a Rank 3 spell slot to gain 3 additional Staff Charges.
