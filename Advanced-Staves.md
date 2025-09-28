@@ -1,5 +1,5 @@
 ## **Advanced Staves**:
-Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They will have up to Rank 6 spells, and their passives are often more notable.
+Advanced Staves are those whose progression normally comes at Levels 6, 8, and 12. They will normally have up to Rank 6 spells, and their passives are often more notable.
 
 ### **Boreal Staff**
 * Passive: Runes, 2d4 Special Attack (1/fight)
@@ -60,6 +60,16 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They w
 * Notes:
 
 ### **Staff of Impossible Visions**
+* Passive: Short range Eye summon (In Dev.)
+* Cantrip: Daze
+* Rank 1: Fear, Phantom Pain
+* Rank 2: Augury (No Idea), Paranoia (No Idea)
+* Rank 3: Hypnotize, Paralyze
+* Rank 4: Vision of Death, Countless Eyes (In Dev.)
+* Rank 5: Strange Geometry (No Idea)
+* Notes: Level 6 and 12 are the levels this staff has progression for
+
+### **Ringmaster Staff**
 * Passive: 
 * Cantrip: 
 * Rank 1: 
@@ -70,16 +80,6 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They w
 * Notes:
 
 ### **Guardian Staff**
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
-* Notes:
-
-### **Ringmaster Staff**
 * Passive: 
 * Cantrip: 
 * Rank 1: 
