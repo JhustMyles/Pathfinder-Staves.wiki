@@ -1,10 +1,10 @@
 ## **Staff Charges:**
 Staves come with a set amount of staff charges that can be used in a given day, equal to the rank of your highest spell slot. 
-* Ex. Hitting level 11 and getting your first 6th rank spell slots would increase the number of staff charges you get at base to 6.
+> * Ex. Hitting level 11 and getting your first 6th rank spell slots would increase the number of staff charges you get at base to 6.
 
 ## **Spell Cost:**
 Spells cost a number of staff charges equal to their rank. 
-* Ex. A Rank 1 Breathe Fire only costs you one staff charge, while a Rank 2 Breathe Fire would cost 2 Staff Charges.
+> * Ex. A Rank 1 Breathe Fire only costs you one staff charge, while a Rank 2 Breathe Fire would cost 2 Staff Charges.
 
 ## **Flexible Casting** (Unlocked @ Level 3)
 Spontaneous Casters can consume a spell slot of a given rank to give themselves a buff that reduces the cost of an equal ranked staff spell to one charge. 
