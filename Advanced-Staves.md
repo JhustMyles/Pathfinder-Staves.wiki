@@ -1,6 +1,7 @@
 ## **Advanced Staves**:
+Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They will have up to Rank 6 spells, and their passives are often more notable.
+
 ### **Boreal Staff**
-* Level: 6, 8, 12
 * Passive: Runes, 2d4 Special Attack (1/fight)
 * Cantrip: Frostbite
 * Rank 1: Chilling Spray, Gust of Wind
@@ -13,18 +14,16 @@
 * Note 2: May eventually change Mourning Frost to a Boreal Staff and add a ring with its current effect
 
 ### **Staff of the Tempest**
-* Level: 
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
-* Notes:
+* Passive: Ignore concealed from weather
+* Cantrip: Electric Arc
+* Rank 1: Hydraulic Push, Thunderstrike
+* Rank 2: Mist, Resist Electricity, Thunderstrike
+* Rank 3: Lightning Bolt, Wall of Wind (In Dev.)
+* Rank 4: Hydraulic Torrent, Lightning Bolt
+* Rank 5: Hydraulic Torrent, Lightning Storm (In Main Dev.)
+* Rank 6: Chain Lightning, Hydraulic Torrent
 
 ### **Staff of Metal**
-* Level: 
 * Passive: 
 * Cantrip: 
 * Rank 1: 
@@ -35,7 +34,6 @@
 * Notes:
 
 ### **Staff of Elemental Power**
-* Level: 
 * Passive: 
 * Cantrip: 
 * Rank 1: 
@@ -46,7 +44,6 @@
 * Notes:
 
 ### **Verdant Staff**
-* Level: 
 * Passive: 
 * Cantrip: 
 * Rank 1: 
@@ -57,7 +54,6 @@
 * Notes:
 
 ### **Ringmaster Staff**
-* Level: 
 * Passive: 
 * Cantrip: 
 * Rank 1: 
@@ -68,7 +64,6 @@
 * Notes:
 
 ### **Staff of Control**
-* Level: 
 * Passive: 
 * Cantrip: 
 * Rank 1: 
@@ -79,7 +74,6 @@
 * Notes:
 
 ### **Staff of Impossible Visions**
-* Level: 
 * Passive: 
 * Cantrip: 
 * Rank 1: 
@@ -90,7 +84,6 @@
 * Notes:
 
 ### **Guardian Staff**
-* Level: 
 * Passive: 
 * Cantrip: 
 * Rank 1: 
@@ -101,7 +94,6 @@
 * Notes:
 
 ### **Staff of Protection**
-* Level: 
 * Passive: 
 * Cantrip: 
 * Rank 1: 
@@ -112,7 +104,6 @@
 * Notes:
 
 ### **Staff of Final Rest**
-* Level: 
 * Passive: 
 * Cantrip: 
 * Rank 1: 
