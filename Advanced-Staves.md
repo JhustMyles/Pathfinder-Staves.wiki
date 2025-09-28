@@ -48,16 +48,6 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They w
 * Note 1: Level 6 and 12 are the levels this staff has progression for
 * Note 2: May eventually change Faithwarden to a Verdant Staff and add a ring with its current effect
 
-### **Ringmaster Staff**
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
-* Notes:
-
 ### **Staff of Control**
 * Passive: 
 * Cantrip: 
@@ -79,6 +69,16 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They w
 * Notes:
 
 ### **Guardian Staff**
+* Passive: 
+* Cantrip: 
+* Rank 1: 
+* Rank 2: 
+* Rank 3: 
+* Rank 4: 
+* Rank 5: 
+* Notes:
+
+### **Ringmaster Staff**
 * Passive: 
 * Cantrip: 
 * Rank 1: 
