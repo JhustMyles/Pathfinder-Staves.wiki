@@ -18,9 +18,9 @@ Advanced Staves are those whose progression comes at Levels 6, 8, and 12. They w
 * Cantrip: Electric Arc
 * Rank 1: Hydraulic Push, Thunderstrike
 * Rank 2: Mist, Resist Electricity, Thunderstrike
-* Rank 3: Lightning Bolt, Wall of Wind (In Dev.)
+* Rank 3: Lightning Bolt, _Wall of Wind (In Dev.)_
 * Rank 4: Hydraulic Torrent, Lightning Bolt
-* Rank 5: Hydraulic Torrent, Lightning Storm (In Main Dev.)
+* Rank 5: Hydraulic Torrent, _Lightning Storm (In Main Dev.)_
 * Rank 6: Chain Lightning, Hydraulic Torrent
 
 ### **Staff of Metal**
