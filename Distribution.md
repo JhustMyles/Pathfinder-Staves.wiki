@@ -1,5 +1,5 @@
-### **Act One:**
-## **Wilderness:**
+## **Act One:**
+### **Wilderness:**
 * Aaron - Grove - Primal
 * Dammon - Grove - Primal, Occult
 * Volo - Grove/Goblin - Occult
@@ -7,24 +7,24 @@
 * Glomp (Replaces Grat) - Goblin - Primal, Occult
 * Roah Moonglow - Goblin - Occult
 
-## **Underdark:**
+### **Underdark:**
 * Blurg - Grotto - Primal
 * Omeluum - Grotto - Occult
 * Corsair Greymon - Grymforge - Primal, Occult
 
-## **Mountain Pass:**
+### **Mountain Pass:**
 * Lady Esther - Monastary Trail - Primal
 * Jeera - Creche - Occult
 *
 
-### **Act Two:**
-## **Last Light:**
+## **Act Two:**
+### **Last Light:**
 
-## **Reithwin:**
+### **Reithwin:**
 
-## **Gauntlet of Shar:**
+### **Gauntlet of Shar:**
 
-## **Moonrise Towers:**
+### **Moonrise Towers:**
 
-### **Act Three:**
-## **TBD:**
+## **Act Three:**
+### **TBD:**
