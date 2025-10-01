@@ -30,10 +30,10 @@
 * Note: Cut (Currently)
 
 ### Gasping Lament
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
+* Passive: +2 Intimidation, +2 Performance
+* Cantrip: Message _(No Idea)_
+* Rank 1: Charm, Command
+* Rank 2: Sonata Span _(Maybe)_, Ventriloquism _(Maybe)_
+* Rank 3: Shatter, Enthrall _(Maybe)_
+* Rank 4: Honeyed Words _(Dev.)_, Infectious Melody _(No Idea)_
+* Rank 5: Command, Concordant Choir
