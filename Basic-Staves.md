@@ -22,9 +22,9 @@ Basic Staves are those whose progression comes at Levels 3, 8, and/or 12. They w
 * Passive: Step into Difficult Terrain
 * Cantrip: Electric Arc, _Gale Blast (Dev.)_
 * Rank 1: Gust of Wind, Tailwind, _Air Bubble (Dev.)_
-* Rank 2: Breathe Fire, _Floating Flame (Dev.)_
-* Rank 3: Ash Cloud, Mist
-* Rank 4: Blazing Dive, Lightning Bolt, _Wall of Wind (Dev.)_
+* Rank 2: Ash Cloud, Mist
+* Rank 3: Blazing Dive, Lightning Bolt, _Wall of Wind (Dev.)_
+* Rank 4: Ash Cloud, Fly
 * Rank 5: Blazing Dive, Lightning Bolt, _Lightning Storm (Main Dev.)_
 
 ### Staff of Earth
