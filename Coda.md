@@ -1,6 +1,6 @@
 ## **Coda:**
 ### Drums of War
-* Passive: +1 Performance, +5 movement
+* Passive: +1/2 Performance, +5 movement
 * Cantrip: Shield
 * Rank 1: Force Barrage, Mystic Armor, Sure Strike _(Dev.)_
 * Rank 2: False Vitality, Noise Blast, Spiritual Armament _(Dev.)_
@@ -18,22 +18,16 @@
 * Rank 5: Charm, Glimmer of Charm _(No Idea)_, Suggestion, Telepathy _(No Idea)_
 
 ### Strings of Turmoil
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
+* Passive: +1/2 Intimidation, +1/2 Performance
+* Cantrip: Daze
+* Rank 1: Bane
+* Rank 2: Shatter, Silence, Knock _(Dev.)_, Deafness _(No Idea)_
+* Rank 3: Paralyze, Shift Blame _(No Idea)_
+* Rank 4: Confusion, Painful Vibrations
+* Rank 5: Banishment, Synaptic Pulse, Wave of Despair _(No Idea)_
 
 ### Entertainers Lute (Not Possible)
-* Passive: 
-* Cantrip: 
-* Rank 1: 
-* Rank 2: 
-* Rank 3: 
-* Rank 4: 
-* Rank 5: 
+* Note: Cut (Currently)
 
 ### Gasping Lament
 * Passive: 
